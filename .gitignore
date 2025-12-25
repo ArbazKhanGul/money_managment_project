@@ -1,0 +1,111 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Production builds
+/build
+/dist
+
+# Testing
+/coverage
+*.lcov
+.nyc_output
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs
+*.log
+lerna-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backend specific
+backend/uploads/
+backend/temp/
+
+# React Native / Metro
+management_app/.expo/
+management_app/.expo-shared/
+management_app/metro.config.js.bak
+
+# Android
+management_app/android/app/build/
+management_app/android/app/release/
+management_app/android/.gradle/
+management_app/android/build/
+management_app/android/app/src/main/assets/index.android.bundle
+management_app/android/app/src/main/res/drawable-*/
+management_app/android/app/src/main/res/raw/
+*.apk
+*.aab
+*.ap_
+*.dex
+local.properties
+
+# iOS
+management_app/ios/build/
+management_app/ios/Pods/
+management_app/ios/*.xcworkspace/xcuserdata/
+management_app/ios/*.xcodeproj/xcuserdata/
+management_app/ios/*.xcodeproj/project.xcworkspace/xcuserdata/
+management_app/ios/Podfile.lock
+*.ipa
+*.xcuserstate
+DerivedData/
+
+# FastlaneMatch
+management_app/ios/fastlane/report.xml
+management_app/ios/fastlane/Preview.html
+management_app/ios/fastlane/screenshots
+management_app/ios/fastlane/test_output
+
+# Bundle artifacts
+*.jsbundle
+
+# CocoaPods
+management_app/ios/Pods/
+
+# Buck
+management_app/.buckconfig.local
+management_app/.buckd/
+management_app/buck-out/
+
+# Watchman
+.watchmanconfig
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Yarn
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*

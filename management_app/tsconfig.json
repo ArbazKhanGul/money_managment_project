@@ -1,0 +1,32 @@
+{
+  "extends": "@react-native/typescript-config",
+  "compilerOptions": {
+    "types": ["jest", "nativewind/types"],
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "moduleResolution": "bundler",
+    "jsx": "react-native",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@modules/*": ["src/modules/*"],
+      "@core/*": ["src/core/*"],
+      "@shared/*": ["src/shared/*"],
+      "@assets/*": ["src/assets/*"],
+      "@hooks/*": ["src/core/hooks/*"],
+      "@stores/*": ["src/core/stores/*"],
+      "@services/*": ["src/core/services/*"],
+      "@utils/*": ["src/core/utils/*"],
+      "@app-types/*": ["src/core/types/*"],
+      "@navigation/*": ["src/core/navigation/*"],
+      "@components/*": ["src/shared/components/*"],
+      "@config/*": ["src/core/config/*"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx", "nativewind-env.d.ts"],
+  "exclude": ["**/node_modules", "**/Pods", "**/.git", "**/__tests__"]
+}
